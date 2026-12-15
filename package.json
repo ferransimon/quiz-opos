@@ -6,21 +6,27 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "vitest run",
+    "data:build": "mkdir -p .data && for m in A B C; do /tmp/pdftext \"$EXAM_PDF_DIR/model$m.pdf\" .data/model$m.json; done && node scripts/parse-exam.mjs .data .data/raw.json && node scripts/build-questions.mjs .data/raw.json src/data/questions.json",
+    "postbuild": "node scripts/build-sw.mjs"
   },
   "dependencies": {
+    "idb-keyval": "^6.3.0",
     "next": "16.5.2",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@tailwindcss/turbopack": "4.3.3",
-    "@types/node": "^20",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^22.20.8",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^10",
     "eslint-config-next": "16.5.2",
+    "puppeteer-core": "^26.2.0",
     "tailwindcss": "4.3.3",
-    "typescript": "^5"
+    "typescript": "^5",
+    "vitest": "^5.1.2"
   }
 }

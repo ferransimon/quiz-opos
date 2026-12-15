@@ -1,26 +1,108 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
+/* Paleta pastel. Text fosc sobre fons clars: contrast ≥ 4.5:1 en tots els parells fg/bg. */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-cream: #fffbf5;
+  --color-paper: #ffffff;
+  --color-ink: #2e2a3b;
+  --color-muted: #625d78;
+  --color-line: #ece6f3;
+
+  --color-lav-100: #f1ecfb;
+  --color-lav-200: #e4dbf7;
+  --color-lav-400: #b9a5e6;
+  --color-lav-700: #4b3a7a;
+
+  --color-mint-100: #e6f6ea;
+  --color-mint-200: #d2eedb;
+  --color-mint-400: #8fd1a6;
+  --color-mint-700: #1f6b3a;
+
+  --color-peach-100: #fff0e4;
+  --color-peach-200: #fce0cb;
+  --color-peach-400: #f2b58c;
+  --color-peach-700: #7a4220;
+
+  --color-sky-100: #e8f4fc;
+  --color-sky-200: #d3e9f8;
+  --color-sky-400: #8ec3ea;
+  --color-sky-700: #24506f;
+
+  --color-rose-100: #fdeef1;
+  --color-rose-200: #f9d8df;
+  --color-rose-400: #eda0b4;
+  --color-rose-700: #8a2a40;
+
+  --color-butter-100: #fff8dc;
+  --color-butter-200: #fdefb2;
+  --color-butter-400: #ebd27a;
+  --color-butter-700: #6b5410;
+
+  --font-sans: var(--font-nunito), ui-rounded, system-ui, sans-serif;
+  --radius-card: 1.5rem;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+:root {
+  color-scheme: light;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  /* espai per a la navegació inferior en mòbil */
+  padding-bottom: calc(5.5rem + env(safe-area-inset-bottom));
+}
+
+@media (min-width: 768px) {
+  body {
+    padding-bottom: 0;
+  }
+}
+
+/* Durant un quiz/simulacre només hi ha la pregunta (sense navegació). */
+body[data-quiz] [data-bottom-nav] {
+  display: none;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-lav-700);
+  outline-offset: 3px;
+  border-radius: 0.75rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Components reutilitzables (Tailwind v4: @utility perquè es puguin combinar amb @apply) */
+@utility card {
+  @apply rounded-[var(--radius-card)] border border-line bg-paper p-5 shadow-[0_2px_0_0_var(--color-line)];
+}
+@utility btn {
+  @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-2xl px-5 py-3 text-base font-bold transition active:scale-[0.98];
+}
+@utility btn-primary {
+  @apply btn bg-lav-700 text-white hover:bg-[#3e2f69];
+}
+@utility btn-soft {
+  @apply btn bg-lav-200 text-lav-700 hover:bg-lav-400/60;
+}
+@utility btn-ghost {
+  @apply btn border border-line bg-paper text-ink hover:bg-lav-100;
 }

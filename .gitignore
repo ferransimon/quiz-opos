@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# artefactes locals (la config local de npm genera fitxers pnpm; el projecte usa npm)
+pnpm-lock.yaml
+pnpm-workspace.yaml
+
+# dades temporals de l'extracció de preguntes
+/.data

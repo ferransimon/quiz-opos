@@ -1,0 +1,3257 @@
+[
+ {
+  "id": "q001",
+  "stem": "D’acord amb l'article 7 del Decret 276/2016, de 19 de juliol, de les funcions de guàrdia i del sistema de comandament dels serveis de prevenció, extinció d'incendis i salvaments de la Generalitat de Catalunya, quines són les posicions en què s’estructura l’àmbit operatiu de la guàrdia?",
+  "options": [
+   "Cap de torn, cap de guàrdia, responsable de sortida i cap de coordinació territorial.",
+   "Cap operatiu, cap territorial, sotscap territorial i cap de sortida.",
+   "Cap de sortida, sotscap operatiu i cap de la Sala Central de Bombers.",
+   "Cap de parc, cap de la Regió d’Emergències i sotsdirector general operatiu."
+  ],
+  "correct": 1,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 1
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 67
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 2
+   }
+  ]
+ },
+ {
+  "id": "q002",
+  "stem": "Estàs situat al municipi de Vandellòs i es declara un incendi forestal a Tivissa amb vent de mestral. Quin corredor viari d’evacuació hauries d’utilitzar?",
+  "options": [
+   "C-44 cap a l'Hospitalet de l’Infant i seguir per la AP-7 direcció sud.",
+   "C-13 cap a Móra d’Ebre i seguir per C-12 cap a Lleida.",
+   "C-44 cap a Móra d’Ebre i C-13 cap a Tortosa.",
+   "C-31 fins AP-7 i cap al Nord."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 2
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 93
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 38
+   }
+  ]
+ },
+ {
+  "id": "q003",
+  "stem": "Quina de les afirmacions següents és CORRECTA?",
+  "options": [
+   "El fenomen de l’spalling es produeix per l’afectació del foc formant una crosta típica que recorda la pell d’un cocodril.",
+   "El fenomen de l’spalling consisteix en l’expulsió d’una porció superficial del formigó vers l’exterior de la peça.",
+   "El fenomen de l’spalling només es produeix en estructures de fusta.",
+   "El fenomen de l’spalling només es produeix en estructures metàl·liques."
+  ],
+  "correct": 1,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 3
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 5
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 31
+   }
+  ]
+ },
+ {
+  "id": "q004",
+  "stem": "Una persona baixa lliscant per una rampa metàl·lica i llisa des d’una alçada de 5 metres. Es desplaça sense fregament ni pèrdua d’energia. Quina serà la seva velocitat just abans d’arribar a terra si utilitza 10 m/s2 com a acceleració de la gravetat?",
+  "options": [
+   "10 m/s.",
+   "100 m/s.",
+   "7,07 m/s.",
+   "98 m/s."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 4
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 52
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 84
+   }
+  ]
+ },
+ {
+  "id": "q005",
+  "stem": "Quins dels següents són els mecanismes de transmissió tèrmica o de la calor?",
+  "options": [
+   "Transmitància, resistivitat i transferència.",
+   "Conducció, convecció i radiació.",
+   "Resistència, conductivitat i conductància.",
+   "Emissivitat, reflectància i conducció."
+  ],
+  "correct": 1,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 5
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 49
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 65
+   }
+  ]
+ },
+ {
+  "id": "q006",
+  "stem": "Has de fer un rescat en un ascensor que es troba entre dues plantes. Aquest consta d’una cabina de quatre places on s’allotgen els usuaris i d’un contrapès units per un cable d’acer a través d’una politja fixa. Si el contrapès pesa aproximadament el mateix que la suma de la cabina més un 50% dels passatgers admissibles, i en aquest moment només hi ha un usuari estàndard dins l’ascensor, cap on dirigim la cabina per tal d’efectuar el rescat amb el menor esforç mecànic possible?",
+  "options": [
+   "En sentit ascendent.",
+   "En sentit descendent.",
+   "Les masses referides no són determinants per fer el rescat.",
+   "En qualsevol sentit ja que el sistema està igualat."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 6
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 9
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 9
+   }
+  ]
+ },
+ {
+  "id": "q007",
+  "stem": "En quin principi es fonamenta el funcionament d’una cisalla hidràulica, per tal d’aplicar la força de tall a partir del líquid del sistema?",
+  "options": [
+   "El principi de Pascal.",
+   "L’equació de Bernoulli.",
+   "El teorema de Torricelli.",
+   "El principi d’Arquimedes."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 7
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 59
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 90
+   }
+  ]
+ },
+ {
+  "id": "q008",
+  "stem": "Com a norma general, què farem si en un servei el nostre comandament ens demana tallar la clau de gas de tot un edifici plurifamiliar?",
+  "options": [
+   "Buscarem l’escomesa de l’edifici i tancarem aquesta clau.",
+   "Buscarem la clau de l’abonat i tancarem aquesta clau.",
+   "Buscarem la clau de l’habitatge i tancarem aquesta clau.",
+   "Buscarem la clau de l’aparell defectuós i tancarem aquesta clau."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 8
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 37
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 75
+   }
+  ]
+ },
+ {
+  "id": "q009",
+  "stem": "Quin dels següents materials NO treballa bé a flexió?",
+  "options": [
+   "Acer.",
+   "Formigó.",
+   "Fusta.",
+   "Formigó armat."
+  ],
+  "correct": 1,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 9
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 11
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 87
+   }
+  ]
+ },
+ {
+  "id": "q010",
+  "stem": "Quina relació és CORRECTA entre municipi i comarca?",
+  "options": [
+   "Espot està situat al Pallars Jussà.",
+   "Cabacés està situat a l'Alt Empordà.",
+   "Gisclareny està situat al Bages.",
+   "Rubió està situat a l’Anoia."
+  ],
+  "correct": 3,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 10
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 3
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 46
+   }
+  ]
+ },
+ {
+  "id": "q011",
+  "stem": "Si tenim un cargol de cap hexagonal normalitzat (DIN 933/ ISO 4017) de M6, un de M8 i un altre de M10 i les seves femelles, quines claus fixes agafarem per cargolar-les?",
+  "options": [
+   "La de 10, 13 i 17, respectivament.",
+   "La de 10, 12 i 14, respectivament.",
+   "La de 6, 8 i 10, respectivament.",
+   "La de 10, 11 i 12, respectivament."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 11
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 81
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 82
+   }
+  ]
+ },
+ {
+  "id": "q012",
+  "stem": "De quin riu és afluent el riu Flamisell?",
+  "options": [
+   "Noguera Ribagorçana.",
+   "Noguera Pallaresa.",
+   "El Segre.",
+   "El Garona."
+  ],
+  "correct": 1,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 12
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 84
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 32
+   }
+  ]
+ },
+ {
+  "id": "q013",
+  "stem": "Tens un mapa topogràfic 1:50.000 (declinació magnètica 0º). Has d’anar del punt 1 (coordenades UTM 31T 428000 E 4651000 N) al punt 2 (coordenades UTM 31T 428000 E 4650000 N). Quin rumb geogràfic (en graus) hauràs de seguir i quina és la distància que hi ha?",
+  "options": [
+   "Rumb 180°, distància 10 km.",
+   "Rumb 0°, distància 10 km.",
+   "Rumb 180°, distància 1 km.",
+   "Rumb 0°, distància 1 km."
+  ],
+  "correct": 2,
+  "annulled": false,
+  "needsImage": true,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 13
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 13
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 22
+   }
+  ]
+ },
+ {
+  "id": "q014",
+  "stem": "Quina és la funció del diferencial en un vehicle?",
+  "options": [
+   "Permet que les dues rodes motrius girin solidàries en els girs.",
+   "Permet que les rodes motrius girin a diferents velocitats, evitant que patinin les rodes en els girs: la interior al gir va més lenta i l'exterior al gir va més ràpida.",
+   "Permet que totes les rodes girin solidàries sempre.",
+   "Permet que les rodes motrius girin a diferents velocitats, evitant que patinin les rodes en els girs: la interior al gir va més ràpida i l'exterior al gir va més lenta."
+  ],
+  "correct": 1,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 14
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 47
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 93
+   }
+  ]
+ },
+ {
+  "id": "q015",
+  "stem": "Disposem d’una instal·lació de plaques fotovoltàiques en què cada placa té les característiques tècniques següents: 8 panells amb cèl·lules policristal·lines a 42 V i 13 A. Quina potència i quin tipus de corrent generarà la instal·lació si les plaques estan connectades en sèrie, tenint en compte que es tracta de cèl·lules policristal·lines?",
+  "options": [
+   "4,368 KW de corrent alterna.",
+   "4.368 KW de corrent continua.",
+   "4,368 KW de corrent continua.",
+   "4.368 KW de corrent alterna."
+  ],
+  "correct": 2,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 15
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 78
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 78
+   }
+  ]
+ },
+ {
+  "id": "q016",
+  "stem": "Davant d’una instal·lació domèstica que consta d’una ampolla comercial de butà de 12,5 kg i que alimenta una estufa mitjançant un tub taronja normalitzat UNE 53539, quina dada hem de trobar al tub?",
+  "options": [
+   "La data d’instal·lació del tub.",
+   "La data de caducitat del tub.",
+   "Les dades de l'instal·lador.",
+   "La data de la propera revisió."
+  ],
+  "correct": 1,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 16
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 1
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 80
+   }
+  ]
+ },
+ {
+  "id": "q017",
+  "stem": "Estàs apagant l’incendi d’un pis amb electrificació bàsica on ha cremat una part de la instal·lació elèctrica. Observes que s’han vist afectats uns tubs pels quals passen 3 conductors de secció 1,5 mm², 2,5 mm², 4 mm² i 6 mm². Quina estança alimentaven aquests conductes?",
+  "options": [
+   "El bany.",
+   "La cuina.",
+   "L’habitació principal.",
+   "La sala d’estar."
+  ],
+  "correct": 1,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 17
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 73
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 66
+   }
+  ]
+ },
+ {
+  "id": "q018",
+  "stem": "Segons el Reial decret 513/2017, de 22 de maig, pel qual s’aprova el Reglament d’instal·lacions de protecció contra incendis, quina de les següents afirmacions és INCORRECTA en relació als hidrants?",
+  "options": [
+   "Els hidrants són de tipus columna o arqueta (sota terra) i han de portar sempre marcatge CE.",
+   "A les zones urbanes la distància de recorregut real, mesurada horitzontalment, des de la zona a protegir algun hidrant, serà inferior a 100 metres.",
+   "Almenys un dels hidrants, situat a ser possible a l’entrada de l’edifici, haurà de tenir una sortida de 70 mm.",
+   "Els hidrants contra incendis han d’estar situats en llocs fàcilment accessibles, fora d’espais destinats a la circulació i estacionament de vehicles."
+  ],
+  "correct": 2,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 18
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 16
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 89
+   }
+  ]
+ },
+ {
+  "id": "q019",
+  "stem": "En relació amb l’aparició del fogony a Catalunya, es pot afirmar que:",
+  "options": [
+   "És una massa d’aire càlid i sec a sobrevent.",
+   "És una massa d’aire humit i fred i es dona a sotavent.",
+   "És una massa d’aire sec i càlid a sotavent.",
+   "És una massa d’aire humit i fred que guanya pressió amb l’alçada i perd temperatura."
+  ],
+  "correct": 2,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 19
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 63
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 37
+   }
+  ]
+ },
+ {
+  "id": "q020",
+  "stem": "En quines unitats es pot expressar i a quin període de temps s’ha de referir el límit IPVS (immediatament perillós per a la vida i la salut), en cas d’inexistència d’equip respiratori i sense experimentar símptomes greus o efectes irreversibles per a la vida i la salut?",
+  "options": [
+   "En ppm i a 15 minuts.",
+   "En mg/m3 i a 30 minuts.",
+   "En mg/m3 i a 60 minuts.",
+   "En ppm i a 8 hores."
+  ],
+  "correct": 1,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 20
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 12
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 72
+   }
+  ]
+ },
+ {
+  "id": "q021",
+  "stem": "Un bomber detecta una tensió residual de 120 V entre una estructura metàl·lica i el terra, en una zona mullada. Si un company, amb una resistència corporal total estimada de 600 Ω, fa contacte entre aquests dos punts, quina intensitat aproximada li travessaria el cos?",
+  "options": [
+   "0,2 A: equivalent a 200 mA, amb risc elevat de fibril·lació ventricular.",
+   "20 mA: límits segurs segons normativa IEC.",
+   "2,0 A: possible només si la resistència és inferior a 100 Ω.",
+   "0,02 kA: equival a 20 A, propi d’un curtcircuit."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 21
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 82
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 50
+   }
+  ]
+ },
+ {
+  "id": "q022",
+  "stem": "El centre de control de la respiració es troba:",
+  "options": [
+   "Al tronc de l’encèfal.",
+   "Al cerebel.",
+   "A la medul·la espinal.",
+   "Al cervell."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 22
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 51
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 43
+   }
+  ]
+ },
+ {
+  "id": "q023",
+  "stem": "Quina de les eines següents seria l'adequada per poder obrir el pas d’aigua d’un hidrant columna seca H100, si aquest no té volant i no disposem de clau d'hidrant?",
+  "options": [
+   "Una clau fixa 17/19 mm.",
+   "Una clau de tub 17/19 mm.",
+   "Una clau anglesa de 12”.",
+   "Unes alicates universals."
+  ],
+  "correct": 2,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 23
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 46
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 34
+   }
+  ]
+ },
+ {
+  "id": "q024",
+  "stem": "Segons l’ADR, quin número de perill té una matèria líquida inflamable que reacciona amb l’aigua desprenent gasos inflamables?",
+  "options": [
+   "X333.",
+   "323.",
+   "223.",
+   "423."
+  ],
+  "correct": 1,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 24
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 55
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 36
+   }
+  ]
+ },
+ {
+  "id": "q025",
+  "stem": "El teu cotxe de combustió no arrenca perquè té la bateria de 12 V descarregada. Tens a disposició un altre cotxe amb una bateria en bon estat i unes pinces. Com connectaries les pinces entre les dues bateries per arrencar-lo?",
+  "options": [
+   "Una pinça vermella al positiu de la bateria descarregada i l’altra al positiu de la bateria carregada. Una pinça negra al negatiu de la bateria descarregada i l’altra al negatiu de la bateria carregada.",
+   "Una pinça vermella al positiu de la bateria descarregada i l’altra al negatiu de la bateria carregada. Una pinça negra al negatiu de la bateria descarregada i l’altra al positiu de la bateria carregada.",
+   "Una pinça vermella al positiu de la bateria descarregada i l’altra al negatiu de la bateria carregada. Una pinça negra al negatiu de la bateria descarregada i l’altra al positiu de la bateria carregada.",
+   "Una pinça vermella al positiu de la bateria descarregada i l’altra al negatiu de la bateria descarregada. Una pinça negra al positiu de la bateria carregada i l’altra al negatiu de la bateria carregada."
+  ],
+  "correct": null,
+  "annulled": true,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 25
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 20
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 77
+   }
+  ]
+ },
+ {
+  "id": "q026",
+  "stem": "Als efectes de la Llei 19/2020, del 30 de desembre, d’igualtat de tracte i no-discriminació, s’entén per accions positives:",
+  "options": [
+   "Les modificacions i les adaptacions necessàries i adequades que s’apliquen per garantir el gaudi o l’exercici de tots els drets humans i llibertats fonamentals.",
+   "Les diferències de tracte orientades a prevenir, eliminar i, si escau, compensar qualsevol forma de discriminació en la seva dimensió col·lectiva o social, que s’han d’aplicar mentre subsisteixin les situacions de discriminació que les justifiquen.",
+   "L’acció educativa que potencia la igualtat real d’oportunitats i l’eliminació de qualsevol mena de discriminació per raó d’orientació sexual, identitat de gènere o expressió de gènere.",
+   "Evitar qualsevol de les formes de discriminació."
+  ],
+  "correct": 1,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 26
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 38
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 73
+   }
+  ]
+ },
+ {
+  "id": "q027",
+  "stem": "Quina de les afirmacions següents descriu correctament l’aplicació de la llei d’Ohm en circuits de corrent altern?",
+  "options": [
+   "La llei d’Ohm només és vàlida quan no hi ha components que provoquin desfasament entre tensió i intensitat.",
+   "En presència de reactància, la llei d’Ohm continua essent vàlida si es considera la impedància del circuit.",
+   "La llei d’Ohm deixa de ser vàlida en corrent altern si el circuit inclou condensadors o inductàncies.",
+   "En corrent altern, la llei d’Ohm només és aplicable a valors mitjans de tensió i intensitat, però no a valors eficaços."
+  ],
+  "correct": 1,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 27
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 75
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 64
+   }
+  ]
+ },
+ {
+  "id": "q028",
+  "stem": "Si fem servir un extintor de pols química en un foc de classe A, i ha generat com a residu àcid metafosfòric, quin tipus d’agent extintor hem utilitzat?",
+  "options": [
+   "Pols química seca ABC.",
+   "Pols química seca BC.",
+   "Pols química humida d’acetat de potassi.",
+   "Pols especial per metall, com Metal Guard."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 28
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 32
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 27
+   }
+  ]
+ },
+ {
+  "id": "q029",
+  "stem": "Actualment, alguns motors de combustió, com els dels camions de bombers, són del tipus combustió interna, sobrealimentats per turbocompressor tradicional, amb gasoil com a combustible i amb sistemes d’injecció additiu AdBlue. En el moment en què el motor ha assolit la temperatura idònia de treball i gira a unes 1.800 rpm, l’aire d’admissió quan passa per l’intercooler:",
+  "options": [
+   "S’escalfa al seu pas amb pressió superior a l'atmosfèrica.",
+   "Es refreda al seu pas a pressió atmosfèrica.",
+   "Per l’intercooler passen els gasos d’escapament.",
+   "És aire que abans s’ha escalfat en passar pel turbocompressor."
+  ],
+  "correct": 3,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 29
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 10
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 24
+   }
+  ]
+ },
+ {
+  "id": "q030",
+  "stem": "Com s'anomena el moment d’una força tangencial aplicada a una determinada distància d’un eix de rotació, que en un motor equival al moment de torsió del cigonyal o de l’eix motor i representa la capacitat de produir treball?",
+  "options": [
+   "Potència indicada i s’expressa en cavalls de vapor (cv) o en watts (W).",
+   "Treball motriu i s'expressa en joules (J).",
+   "Parell motor i s’expressa en newtons per metre (Nm).",
+   "Potència efectiva i s’expressa en cavalls de vapor (CV) o en watts (W)."
+  ],
+  "correct": 2,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 30
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 2
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 91
+   }
+  ]
+ },
+ {
+  "id": "q031",
+  "stem": "D’acord amb la Llei 17/2015, del 21 de juliol, d'igualtat efectiva de dones i homes, la igualtat efectiva entre homes i dones es regeix pel principi de:",
+  "options": [
+   "Transversalitat de la perspectiva de gènere i de les polítiques d'igualtat de gènere.",
+   "Discriminació endèmica de les dones.",
+   "Ús no sexista ni androcèntric del llenguatge.",
+   "Defensa dels drets de les dones."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 31
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 86
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 10
+   }
+  ]
+ },
+ {
+  "id": "q032",
+  "stem": "Si en la construcció d’un habitatge es preveu instal·lar 48 punts de llum de 50 watts cadascun, respecte les característiques del circuit C1 d’enllumenat previstes al Reglament electrotècnic de baixa tensió (REBT) es necessitarà:",
+  "options": [
+   "Augmentar la secció i posar un PIA més gran.",
+   "Fer un segon circuit d’enllumenat.",
+   "Reduir la potència d’alguns punts de llum.",
+   "El factor de simultaneïtat de 0,75 fa que no sigui necessari fer cap acció."
+  ],
+  "correct": 1,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 32
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 6
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 18
+   }
+  ]
+ },
+ {
+  "id": "q033",
+  "stem": "La neurona, com a cèl·lula especialitzada, té només una de les característiques següents:",
+  "options": [
+   "Alta resistència a la hipòxia (llarga supervivència davant la falta d’O2).",
+   "Disposa de reserves pròpies d’O2.",
+   "Especialització en la formació i propagació d’impulsos nerviosos.",
+   "Estructura física similar a la d’altres cèl·lules (musculars, òssies, etc.)."
+  ],
+  "correct": 2,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 33
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 35
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 58
+   }
+  ]
+ },
+ {
+  "id": "q034",
+  "stem": "Quan un material exposat a un incendi es fon totalment vol dir que, com a mínim, ha estat exposat a la seva temperatura de fusió. Quin dels següents materials té un punt de fusió més baix?",
+  "options": [
+   "Alumini.",
+   "Coure.",
+   "Acer.",
+   "Titani."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 34
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 53
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 60
+   }
+  ]
+ },
+ {
+  "id": "q035",
+  "stem": "Quina de les accions següents augmenta més el rendiment hidràulic d’una instal·lació de 25 mm de diàmetre si la bomba ens ofereix un cabal constant?",
+  "options": [
+   "Afegir una segona instal·lació de 25 mm igual i en paral·lel a la primera.",
+   "Substituir la instal·lació de 25 mm per una de 45 mm.",
+   "Tancar parcialment el maneral augmentant la velocitat de sortida.",
+   "Prolongar la instal·lació amb un tram de mànega de 25 m."
+  ],
+  "correct": 1,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 35
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 40
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 45
+   }
+  ]
+ },
+ {
+  "id": "q036",
+  "stem": "Quin criteri físic explica la formació d’un arc elèctric entre dues fases en un ambient amb alta humitat?",
+  "options": [
+   "L’aigua actua com a únic conductor directe.",
+   "La disminució de la resistivitat de l’aire afavoreix la ionització.",
+   "La conductivitat de la fase neutra augmenta.",
+   "El camp magnètic força la connexió entre fase i neutre."
+  ],
+  "correct": 1,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 36
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 41
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 44
+   }
+  ]
+ },
+ {
+  "id": "q037",
+  "stem": "Quin dels vehicles següents és el que ofereix un parell motor més proper al seu màxim des de zero revolucions per minut del motor?",
+  "options": [
+   "Vehicle elèctric.",
+   "Vehicle a gas.",
+   "Vehicle de gasolina.",
+   "Vehicle de gasoil."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 37
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 14
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 41
+   }
+  ]
+ },
+ {
+  "id": "q038",
+  "stem": "En suport vital bàsic, assenyala la seqüència d’actuació CORRECTA davant una persona adulta inconscient amb respiració anòmala o absent:",
+  "options": [
+   "Trucar al 112, iniciar 30 compressions toràciques, fer 2 ventilacions de rescat, continuar RCP 30:2, quan arribi un DEA posar-lo en marxa i seguir les seves instruccions.",
+   "Trucar al 112, fer primerament 2 ventilacions de rescat, iniciar 30 compressions toràciques, continuar RCP 30:2, quan arribi un DEA posar-lo en marxa i seguir les seves instruccions.",
+   "Fer primerament 2 ventilacions de rescat, trucar al 112, iniciar 30 compressions toràciques, continuar RCP 30:2, quan arribi un DEA posar-lo en marxa i seguir les seves instruccions.",
+   "Fer primerament 2 ventilacions de rescat, iniciar 30 compressions toràciques, continuar RCP 30:2, trucar al 112 perquè arribi un DEA, quan arribi un DEA posar-lo en marxa i seguir les seves instruccions."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 38
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 25
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 61
+   }
+  ]
+ },
+ {
+  "id": "q039",
+  "stem": "En un pneumàtic amb denominació 195/55 R15 85V, què indica el número 195?",
+  "options": [
+   "El radi del pneumàtic.",
+   "L’amplada del pneumàtic.",
+   "El perfil o flanc.",
+   "L’índex de càrrega."
+  ],
+  "correct": 1,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 39
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 61
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 69
+   }
+  ]
+ },
+ {
+  "id": "q040",
+  "stem": "És un dia de pluja i de sobte ens quedem sense electricitat al parc. Considerant que disposem d'una electrificació bàsica, quina de les afirmacions següents és CORRECTA?",
+  "options": [
+   "Ha saltat l’ICP ja que és un dia fosc i tenim els llums encesos.",
+   "Ha saltat el diferencial, ja que els companys han fet pràctiques d’excarceració i s’han deixat l’allargador elèctric endollat al pati i s’està mullant.",
+   "Ha saltat el PIA, ja que els companys han fet pràctiques d’excarceració i s’han deixat l’allargador elèctric endollat al pati i s’està mullant.",
+   "Ha saltat el PIA ja que han caigut llamps a certa distància."
+  ],
+  "correct": 1,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 40
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 36
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 5
+   }
+  ]
+ },
+ {
+  "id": "q041",
+  "stem": "Volem instal·lar un polsador de parada d’emergència a la porta de la cotxera del parc, que és monofàsica. El polsador de parada d’emergència disposa d’un sistema perquè quedi enclavat després de ser premut i cal que es rearmi manualment. Consta d’un contacte normalment obert i un normalment tancat. Si volem que quan premem el polsador d’emergència s’aturi la porta i soni una sirena, com els hem de connectar?",
+  "options": [
+   "El motor de la porta, al contacte normalment obert i la sirena, al contacte normalment tancat.",
+   "El motor de la porta, al contacte normalment tancat i la sirena, al contacte normalment obert.",
+   "El motor de la porta i la sirena, al contacte normalment obert.",
+   "El motor de la porta i la sirena, al contacte normalment tancat."
+  ],
+  "correct": 1,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 41
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 89
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 20
+   }
+  ]
+ },
+ {
+  "id": "q042",
+  "stem": "Els elements s'identifiquen entre si pel seu nombre atòmic. Quina de les afirmacions següents és CORRECTA?",
+  "options": [
+   "Nombre atòmic (A) és el nombre de protons que té.",
+   "Nombre màssic (Z) és el nombre d'electrons que té.",
+   "Nombre atòmic (Z), és el nombre de neutrons que té.",
+   "Nombre atòmic (Z) és el nombre de protons que té."
+  ],
+  "correct": 3,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 42
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 39
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 49
+   }
+  ]
+ },
+ {
+  "id": "q043",
+  "stem": "Quan ens trobem en la fase C de la valoració primària d'un accidentat, quina de les opcions següents ens facilitarà més ràpidament informació del seu estat?",
+  "options": [
+   "Els polsos central i perifèric.",
+   "La freqüència respiratòria en decúbit.",
+   "La tensió arterial mitjana.",
+   "La freqüència respiratòria en sedestació."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 43
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 57
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 76
+   }
+  ]
+ },
+ {
+  "id": "q044",
+  "stem": "Si es vol convertir l’energia potencial de l’aigua en energia elèctrica, quina turbina serà la més indicada si tenim un salt d’aigua d’uns 200 metres però un cabal variable entre 2 i 100 m3/s?",
+  "options": [
+   "Kaplan.",
+   "Pelton.",
+   "Francis.",
+   "Pelton-Harrys."
+  ],
+  "correct": null,
+  "annulled": true,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 44
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 91
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 35
+   }
+  ]
+ },
+ {
+  "id": "q045",
+  "stem": "En relació amb els alvèols pulmonars, assenyala la resposta CORRECTA:",
+  "options": [
+   "És on té lloc el procés de respiració interna.",
+   "Són els orgànuls on es bombeja la sang oxigenada cap al cor.",
+   "És on es produeix l’intercanvi de gasos entre el cos humà i l’exterior.",
+   "No formen part del procés de respiració externa."
+  ],
+  "correct": 2,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 45
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 34
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 14
+   }
+  ]
+ },
+ {
+  "id": "q046",
+  "stem": "Què és la vàlvula de seguretat per mínima pressió?",
+  "options": [
+   "Permet que un aparell de gas funcioni a una pressió mínima.",
+   "És una vàlvula que calcula el valor mínim de gas que es necessita per tal que un aparell de gas funcioni.",
+   "Permet proporcionar gas als aparells que ho requereixin en el cas que hi hagi un tall de gas en un dels habitatges d’un edifici plurifamiliar.",
+   "Permet que es talli el gas fins que no ens garanteixi l’estanqueïtat de tot el circuit."
+  ],
+  "correct": null,
+  "annulled": true,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 46
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 23
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 3
+   }
+  ]
+ },
+ {
+  "id": "q047",
+  "stem": "Si utilitzem un extintor portàtil de CO2 que es troba exposat al sol, a una temperatura interior de 42 ºC, i el disparem en un local infraventilat on hi ha un incendi actiu amb flama, què es pot afirmar?",
+  "options": [
+   "L’agent extintor es troba en fase gasosa, actua per sufocació i se situarà a la part alta del local.",
+   "L’agent extintor es troba en fase líquida i gasosa, actua per refredament i se situarà a la part baixa del local.",
+   "L’agent extintor es troba en fase gasosa, actua per sufocació i se situarà a la part baixa del local.",
+   "L’agent extintor es troba en fase líquida i gasosa, actua per sufocació i se situarà a la part baixa del local."
+  ],
+  "correct": 2,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 47
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 88
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 83
+   }
+  ]
+ },
+ {
+  "id": "q048",
+  "stem": "Quin sentit té col·locar un accidentat en posició lateral de seguretat?",
+  "options": [
+   "Prevenir lesions cervicals secundàries.",
+   "Evitar que el ferit vomiti.",
+   "Aconseguir que es trobi el més confortable possible.",
+   "Mantenir la via aèria permeable."
+  ],
+  "correct": 3,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 48
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 94
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 13
+   }
+  ]
+ },
+ {
+  "id": "q049",
+  "stem": "Davant d'una contusió al quadrant superior esquerre de l’abdomen, sospitarem lesió fonamentalment a:",
+  "options": [
+   "El fetge.",
+   "El pàncrees.",
+   "La melsa.",
+   "L’estómac."
+  ],
+  "correct": 2,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 49
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 21
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 94
+   }
+  ]
+ },
+ {
+  "id": "q050",
+  "stem": "Com s’anomena el fenomen que es produeix com a conseqüència de l’aportació sobtada d’aire en un incendi en un espai confinat en el qual, per falta d’oxigen, existeixen productes incomplerts de la combustió?",
+  "options": [
+   "Flashover.",
+   "HRRPUA.",
+   "Backdraft.",
+   "BLEVE."
+  ],
+  "correct": 2,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 50
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 22
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 39
+   }
+  ]
+ },
+ {
+  "id": "q051",
+  "stem": "Al massís del Montseny, quina vegetació podem trobar de forma majoritària, en vessants obacs, a la cota entre 1.000 i 1.600 metres aproximadament?",
+  "options": [
+   "Fageda (Fagetum sylvaticae).",
+   "Alzina (Quercus ilex).",
+   "Pi negre (Pinus uncinata).",
+   "Margalló (Chamaerops humilis)."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 51
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 80
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 29
+   }
+  ]
+ },
+ {
+  "id": "q052",
+  "stem": "L'exercici d'un segon lloc de treball o activitat pública o privada requereix:",
+  "options": [
+   "Autorització expressa prèvia, en tots els casos.",
+   "Només cal autorització prèvia quan l’activitat és incompatible.",
+   "Només cal autorització prèvia quan l’activitat és compatible.",
+   "No cal autorització prèvia en cap cas, només comunicació."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 52
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 90
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 59
+   }
+  ]
+ },
+ {
+  "id": "q053",
+  "stem": "Assenyala la resposta CORRECTA respecte d’una escala amb volta a la catalana:",
+  "options": [
+   "Cal armar la cara inferior per suportar els esforços de tracció.",
+   "És un element estructural que treballa principalment a compressió.",
+   "S'utilitza morter de ciment en la primera capa segons l'ordre de construcció.",
+   "Porta elements alleugeridors de tipus ceràmic."
+  ],
+  "correct": 1,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 53
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 42
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 11
+   }
+  ]
+ },
+ {
+  "id": "q054",
+  "stem": "De quin material està fabricat un perfil HEB utilitzat en una estructura portant?",
+  "options": [
+   "Fusta.",
+   "Alumini.",
+   "Acer.",
+   "Formigó."
+  ],
+  "correct": 2,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 54
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 66
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 23
+   }
+  ]
+ },
+ {
+  "id": "q055",
+  "stem": "Quins elements són els que habitualment trobem en un armari de regulació de gas adossat a la façana en un edifici de 5 plantes?",
+  "options": [
+   "Clau d’entrada, filtre de partícules, aparell regulador i clau de sortida.",
+   "Escomesa, aparell regulador amb vàlvula d’alleujament de pressió incorporada (vàlvula de seguretat) i clau de sortida cap a l’edifici.",
+   "Una clau d’entrada, un o diversos filtres de partícules, la vàlvula de sobrepressió i la clau de sortida cap a l’edifici i una placa ADR.",
+   "Clau robinet, aparell regulador i clau de sortida."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 55
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 44
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 25
+   }
+  ]
+ },
+ {
+  "id": "q056",
+  "stem": "A quin parc natural es troba el Far i la punta del Fangar?",
+  "options": [
+   "Delta de l’Ebre.",
+   "Delta del Llobregat.",
+   "El Montgrí, les Illes Medes i el Baix Ter.",
+   "Aiguamolls de l'Empordà."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 56
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 4
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 53
+   }
+  ]
+ },
+ {
+  "id": "q057",
+  "stem": "D’acord amb la Llei 31/1995, de 8 de novembre, de prevenció de riscos laborals, s’ha d’entendre per risc laboral greu i imminent:",
+  "options": [
+   "El que sigui probable racionalment que es materialitzi en un futur immediat i pugui suposar un dany greu per a la salut dels treballadors.",
+   "El que sigui segur racionalment que es materialitzi en un futur immediat i pugui suposar un dany greu per a la salut dels treballadors.",
+   "El que sigui probable racionalment que es materialitzi en un futur mediat i pugui suposar un dany greu per a la salut dels treballadors.",
+   "El que sigui probable racionalment que es materialitzi en un futur immediat o pugui suposar un dany greu per a la salut dels treballadors."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 57
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 56
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 63
+   }
+  ]
+ },
+ {
+  "id": "q058",
+  "stem": "En una sala tècnica, s’inicia un incendi amb flama, i gràcies a la detecció automàtica, es dispara l’extinció automàtica per gas halogenat FM200 (heptafluoropropà). Quin és el mètode d’extinció principal utilitzat per aquest agent extintor?",
+  "options": [
+   "Inhibició.",
+   "Refredament.",
+   "Sufocació.",
+   "Inanició."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 58
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 68
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 33
+   }
+  ]
+ },
+ {
+  "id": "q059",
+  "stem": "Segons la normativa actual respecte del Reglament europeu sobre classificació, etiquetatge i envasament de substàncies i mescles químiques CLP, quina de les opcions següents correspon a una frase d’indicació de perill?",
+  "options": [
+   "P103.",
+   "R22.",
+   "H220.",
+   "S63."
+  ],
+  "correct": 2,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 59
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 31
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 21
+   }
+  ]
+ },
+ {
+  "id": "q060",
+  "stem": "Si en un incendi de vegetació utilitzem l’aigua com a agent extintor, quina afirmació és CERTA en relació amb el seu mètode d’extinció principal i secundari?",
+  "options": [
+   "El principal és el de refredament, gràcies a la seva diferència de temperatura amb el foc, i el secundari és el de la inhibició de la flama.",
+   "El principal és el de refredament, gràcies a la seva elevada calor específica, i el secundari és el de sufocació.",
+   "El principal és el de refredament, gràcies a la seva elevada tensió superficial, i el secundari és el de sufocació.",
+   "El principal és el de refredament, gràcies a la seva elevada calor específica, i el secundari és el de la inhibició de la flama."
+  ],
+  "correct": 1,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 60
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 27
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 4
+   }
+  ]
+ },
+ {
+  "id": "q061",
+  "stem": "El repartiment del consum entre les tres fases d’una línia elèctrica té per objectiu:",
+  "options": [
+   "Subministrar als abonats buscant un equilibri en els consums per cada fase.",
+   "Subministrar als abonats segons si tenen o no tarifa nocturna.",
+   "Subministrar als abonats segons si tenen panells fotovoltaics o no.",
+   "Subministrar als abonats en funció de si tenen comptador analògic o digital."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 61
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 65
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 74
+   }
+  ]
+ },
+ {
+  "id": "q062",
+  "stem": "Indica la resposta INCORRECTA:",
+  "options": [
+   "A les bombes axials, el flux entra i surt, majoritàriament, paral·lel a l’eix.",
+   "Les bombes rotodinàmiques aporten més rendiment que les volumètriques a altes pressions.",
+   "Les bombes centrífugues amb una sola etapa són menys eficients que les que tenen diverses etapes en sèrie.",
+   "Les bombes volumètriques es classifiquen principalment en alternatives i rotatives."
+  ],
+  "correct": 1,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 62
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 30
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 55
+   }
+  ]
+ },
+ {
+  "id": "q063",
+  "stem": "Quin és el tipus de ventilador més idoni si volem moure un gran volum d’aire per unitat de temps (aquest aire pot contenir fum o pols)?",
+  "options": [
+   "Axial.",
+   "Tangencial.",
+   "Centrífug.",
+   "Tèrmic."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 63
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 45
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 8
+   }
+  ]
+ },
+ {
+  "id": "q064",
+  "stem": "Tens una estufa elèctrica de resistència interna de 23 Ω, que vols endollar a la xarxa a 230 V. Quina és la potència d’aquesta estufa?",
+  "options": [
+   "2.300 W.",
+   "23 W.",
+   "230 W.",
+   "10 W."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 64
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 77
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 1
+   }
+  ]
+ },
+ {
+  "id": "q065",
+  "stem": "D'acord amb la norma UNE-EN 1568:19, si trobem un escumogen amb la denominació FFFP-AR, podem afirmar que:",
+  "options": [
+   "És un escumogen amb base proteica i no resistent a líquids polars.",
+   "És un escumogen amb base sintètica i no resistent a líquids polars.",
+   "És un escumogen formador de pel·lícula amb base proteica i resistent a líquids polars.",
+   "És un escumogen formador de pel·lícula amb base sintètica i resistent a líquids polars."
+  ],
+  "correct": 2,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 65
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 26
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 86
+   }
+  ]
+ },
+ {
+  "id": "q066",
+  "stem": "Un treballador precipitat ha patit un traumatisme toràcic dret i presenta una asimetria en els moviments del tòrax. Quin és el procediment d’actuació més adequat?",
+  "options": [
+   "Col·locar l’accidentat sobre el costat dret del tòrax i administrar-li oxigen.",
+   "Col·locar l’accidentat sobre el costat esquerra del tòrax i administrar-li oxigen.",
+   "Col·locar l’accidentat en decúbit pron i administrar-li oxigen.",
+   "Col·locar l’accidentat en posició Anti-Trendelenburg i administrar-li oxigen."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 66
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 50
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 15
+   }
+  ]
+ },
+ {
+  "id": "q067",
+  "stem": "La serra de la Llena està situada al:",
+  "options": [
+   "Vessant sud de la serra del Boix.",
+   "Vessant nord del Montsià.",
+   "Vessant nord-est de les muntanyes de Prades.",
+   "Vessant nord de la serra del Montsant."
+  ],
+  "correct": 3,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 67
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 18
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 57
+   }
+  ]
+ },
+ {
+  "id": "q068",
+  "stem": "Com s’anomena la línia d'intersecció de dos vessants de coberta que s'ajunten formant un angle còncau?",
+  "options": [
+   "Aiguafons.",
+   "Baixant.",
+   "Cavalló.",
+   "Intradós."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 68
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 29
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 19
+   }
+  ]
+ },
+ {
+  "id": "q069",
+  "stem": "Segons les característiques descrites a l’annex A del Document bàsic de seguretat en cas d'incendi del Codi tècnic de l’edificació (CTE), en relació amb les escales especialment protegides, quina de les afirmacions següents és CORRECTA?",
+  "options": [
+   "El vestíbul d’independència d’una escala especialment protegida pot comunicar directament amb els habitatges si aquests tenen porta EI2 45-C5.",
+   "Dues escales especialment protegides poden compartir un mateix vestíbul d’independència si són del mateix edifici.",
+   "Les escales especialment protegides disposen d’un vestíbul d’independència diferent per a cada accés des de cada planta, excepte si es tracta d’una escala oberta a l’exterior i també excepte a la planta de sortida de l’edifici, quan es tracti d’una escala per a evacuació ascendent.",
+   "Les escales especialment protegides no cal que disposin de vestíbuls d’independència."
+  ],
+  "correct": 2,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 69
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 69
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 47
+   }
+  ]
+ },
+ {
+  "id": "q070",
+  "stem": "Una motobomba de rescat fa un treball de 9 kJ en mig minut. Quina potència ha desenvolupat?",
+  "options": [
+   "4,5 W.",
+   "18 W.",
+   "300 W.",
+   "270 W."
+  ],
+  "correct": 2,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 70
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 28
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 28
+   }
+  ]
+ },
+ {
+  "id": "q071",
+  "stem": "Segons el Reglament electrotècnic de baixa tensió (REBT), quina de les seccions següents NO està indicada per a una instal·lació elèctrica d’un habitatge:",
+  "options": [
+   "4 mm².",
+   "6 mm².",
+   "8 mm².",
+   "2,5 mm²."
+  ],
+  "correct": 2,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 71
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 76
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 79
+   }
+  ]
+ },
+ {
+  "id": "q072",
+  "stem": "D’acord amb el seu contingut, la Constitució espanyola garanteix:",
+  "options": [
+   "La retroactivitat de les normes sancionadores favorables.",
+   "La irretroactivitat de les disposicions no sancionadores favorables.",
+   "La irretroactivitat de les disposicions sancionadores no favorables o restrictives de drets individuals.",
+   "La irretroactivitat de les disposicions sancionadores no favorables o restrictives de drets col·lectius."
+  ],
+  "correct": 2,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 72
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 60
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 7
+   }
+  ]
+ },
+ {
+  "id": "q073",
+  "stem": "Una persona del Cos de Bombers puja una escala amb tot l’equip d’intervenció. Quin conjunt de factors determina la força que ha d’exercir per desplaçar-se verticalment?",
+  "options": [
+   "La massa corporal i la inclinació del tronc durant la pujada.",
+   "L’alçada de l’escala i la velocitat amb què puja.",
+   "El temps total emprat en pujar i la força muscular disponible.",
+   "La massa total que desplaça i l’acceleració vertical que experimenta."
+  ],
+  "correct": 3,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 73
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 74
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 26
+   }
+  ]
+ },
+ {
+  "id": "q074",
+  "stem": "Quin és un deure específic dels membres del Cos de Bombers previst per la Llei 5/1994, de 4 de maig, de regulació dels serveis de prevenció i extinció d’incendis i de salvaments de Catalunya?",
+  "options": [
+   "Dur l’uniforme reglamentari.",
+   "Marxar d’un servei, un cop finalitzat l’horari de treball, independentment que no s'hagi estat rellevat o quan la gravetat del sinistre requereixi romandre-hi.",
+   "Gaudir de vacances, llicències i permisos.",
+   "Complir la jornada i l’horari que siguin establerts, d’acord amb la legislació vigent. En situacions de risc o d’emergència, el Departament d’Interior i Seguretat Pública, en cap cas, pot exigir l’execució de tasques fora de l’horari ordinari."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 74
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 85
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 81
+   }
+  ]
+ },
+ {
+  "id": "q075",
+  "stem": "Quina de les següents afirmacions és CORRECTA en relació amb la llei de Fourier?",
+  "options": [
+   "Descriu la quantitat d'energia que irradien els objectes, i més específicament la quantitat d'energia que s'irradia per una freqüència o longitud d'ona donada.",
+   "Defineix la forma en què es transmet la calor per conducció a través d'un medi, segons la qual el flux de calor és proporcional al gradient de temperatura.",
+   "Estableix que la pressió total que exerceix una barreja de gasos ideals és igual a la suma de les pressions parcials.",
+   "És la llei segons la qual, per als gasos ideals, si la temperatura és constant, la pressió i el volum són inversament proporcionals."
+  ],
+  "correct": 1,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 75
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 64
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 16
+   }
+  ]
+ },
+ {
+  "id": "q076",
+  "stem": "Quin dels paràmetres següents NO afecta directament el nivell de perillositat d’un contacte elèctric sobre el cos humà?",
+  "options": [
+   "Durada del contacte.",
+   "Freqüència del corrent.",
+   "Tensió aplicada.",
+   "Potència aparent de la xarxa."
+  ],
+  "correct": 3,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 76
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 70
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 54
+   }
+  ]
+ },
+ {
+  "id": "q077",
+  "stem": "Indica quin d’aquests tipus de reacció química absorbeix energia durant el pas de reactius a productes?",
+  "options": [
+   "Una reacció exotèrmica.",
+   "Una reacció endotèrmica.",
+   "Una reacció de combustió.",
+   "Una reacció de neutralització."
+  ],
+  "correct": 1,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 77
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 15
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 51
+   }
+  ]
+ },
+ {
+  "id": "q078",
+  "stem": "Disposes d’una barra metàl·lica massissa de secció circular a la qual necessites fer una rosca, per la cara exterior. Quina de les eines manuals següents fa aquesta operació?",
+  "options": [
+   "Mascle.",
+   "Filera.",
+   "Cargol.",
+   "Trepant."
+  ],
+  "correct": 1,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 78
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 33
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 88
+   }
+  ]
+ },
+ {
+  "id": "q079",
+  "stem": "Quin efecte produïm quan apliquem una força perpendicular a una clau anglesa per girar una vàlvula?",
+  "options": [
+   "Es maximitza l’energia potencial.",
+   "Es maximitza el moment de la força.",
+   "Es minimitza l’energia potencial.",
+   "Es minimitza el moment de la força."
+  ],
+  "correct": 1,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 79
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 8
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 48
+   }
+  ]
+ },
+ {
+  "id": "q080",
+  "stem": "Segons l’ADR, els números ONU estan composats per 4 xifres. Quin dels següents números no identifica cap matèria?",
+  "options": [
+   "0503.",
+   "4552.",
+   "3218.",
+   "1203."
+  ],
+  "correct": 1,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 80
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 62
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 70
+   }
+  ]
+ },
+ {
+  "id": "q081",
+  "stem": "Quin dels següents NO és un element de fonamentació superficial:",
+  "options": [
+   "Pilots.",
+   "Sabata aïllada.",
+   "Sabata contínua o correguda.",
+   "Sabata combinada."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 81
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 17
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 30
+   }
+  ]
+ },
+ {
+  "id": "q082",
+  "stem": "On anirà ubicada una etiqueta de perill ADR de la classe 7, que té la part superior de color groc amb un trèvol i la part inferior de color blanc amb la paraula radioactiu, un número de color vermell i unes indicacions de contingut, activitat i índex de transport?",
+  "options": [
+   "A la part davantera i darrere del vehicle.",
+   "Als laterals i darrere del vehicle.",
+   "Als embalums.",
+   "Als laterals del vehicle."
+  ],
+  "correct": 2,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 82
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 19
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 56
+   }
+  ]
+ },
+ {
+  "id": "q083",
+  "stem": "Respecte a la pressió de vapor, quina de les afirmacions següents és INCORRECTA?",
+  "options": [
+   "La pressió de vapor de qualsevol substància augmenta amb la temperatura.",
+   "La pressió de vapor donada una substància varia amb l’alçada.",
+   "La pressió de vapor és la mateixa per a qualsevol substància.",
+   "La pressió que exerceix una substància en estat d’equilibri és constant."
+  ],
+  "correct": 2,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 83
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 71
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 6
+   }
+  ]
+ },
+ {
+  "id": "q084",
+  "stem": "Assenyala quina de les expressions següents descriu millor l’efecte Venturi:",
+  "options": [
+   "En reduir la secció de la canonada augmenta la velocitat del fluid, augmentant la pressió estàtica i reduint la dinàmica, cosa que permet la succió de fluid extern al sistema.",
+   "En reduir la secció de la canonada augmenta la velocitat del fluid, augmentant la pressió estàtica i la dinàmica, cosa que evita la succió de fluid extern al sistema.",
+   "En reduir la secció de la canonada augmenta la velocitat del fluid, augmentant la pressió dinàmica i reduint l’estàtica, cosa que permet la succió de fluid extern al sistema.",
+   "En reduir la secció de la canonada disminueix la velocitat del fluid, augmentant la pressió dinàmica i reduint l’estàtica, cosa que permet la sortida de fluid a l’exterior del sistema."
+  ],
+  "correct": 2,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 84
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 83
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 71
+   }
+  ]
+ },
+ {
+  "id": "q085",
+  "stem": "D’acord amb el Reial decret 513/2017, de 22 de maig, pel qual s’aprova el Reglament d’instal·lacions de protecció contra incendis, cada edifici comptarà amb el nombre de columnes seques suficients per tal que la distància entre aquestes columnes, seguint els recorreguts d’evacuació, sigui menor a:",
+  "options": [
+   "30 metres.",
+   "45 metres.",
+   "60 metres.",
+   "75 metres."
+  ],
+  "correct": 2,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 85
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 48
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 12
+   }
+  ]
+ },
+ {
+  "id": "q086",
+  "stem": "Segons el Codi tècnic de l'edificació (CTE) un morter pobre té una dosificació, expressada en kg de ciment per m3 de sorra, menor o igual a:",
+  "options": [
+   "1/2.",
+   "1/4.",
+   "1/8.",
+   "1/1."
+  ],
+  "correct": 2,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 86
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 7
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 85
+   }
+  ]
+ },
+ {
+  "id": "q087",
+  "stem": "Quina d’aquestes mesures indica una pressió més elevada?",
+  "options": [
+   "6 bar.",
+   "87 psi.",
+   "750 kPa.",
+   "90 m.c.a."
+  ],
+  "correct": 3,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 87
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 95
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 52
+   }
+  ]
+ },
+ {
+  "id": "q088",
+  "stem": "Quina de les afirmacions següents és CORRECTA?",
+  "options": [
+   "El sotapont és l’element que assegura la uniforme repartició dels esforços a absorbir pels puntals i es col·locarà al terra.",
+   "El sotapont és l’element que no assegura la uniforme repartició dels esforços a absorbir pels puntals i es col·locarà inclinat en cas de murs de contenció.",
+   "El sotapont és l’element que assegura la uniforme repartició dels esforços a absorbir pels puntals i es col·locarà perpendicular al sostre.",
+   "El sotapont és l’element que assegura la uniforme repartició dels esforços a absorbir pels puntals i es col·locarà al sostre."
+  ],
+  "correct": 3,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 88
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 92
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 62
+   }
+  ]
+ },
+ {
+  "id": "q089",
+  "stem": "Actualment, els tubs de distribució d’aigua potable més utilitzats són el polietilè o la fosa dúctil. Tria la resposta CORRECTA sobre les propietats d’aquests dos materials:",
+  "options": [
+   "La fosa dúctil és més estable als canvis de temperatura i més resistent a impactes.",
+   "El polietilè és més estable als canvis de temperatura i molt bon aïllant tèrmic.",
+   "Els dos materials tenen una estabilitat tèrmica similar, però el polietilè és més resistent a la corrosió.",
+   "Tot i ser materials molt diferents, tenen una estabilitat tèrmica i resistència a l’impacte similars."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 89
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 24
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 95
+   }
+  ]
+ },
+ {
+  "id": "q090",
+  "stem": "Quina de les substàncies següents té un límit inferior d’inflamabilitat més alt?",
+  "options": [
+   "Monòxid de carboni.",
+   "Metà.",
+   "Butà.",
+   "Propà."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 90
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 43
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 42
+   }
+  ]
+ },
+ {
+  "id": "q091",
+  "stem": "Un motor de combustió dièsel d'un camió de bombers amb una estructura de 6 cilindres en línia està en funcionament i el seu volant d'inèrcia gira a 2.000 rpm. Sabent que aquests motors són de 4 temps i que les vàlvules d'escapament s'obren un cop per cada dues voltes del cigonyal, a quina velocitat està girant el cigonyal en aquest mateix instant?",
+  "options": [
+   "1.000 rpm.",
+   "3.500 rpm.",
+   "2.000 rpm.",
+   "4.000 rpm."
+  ],
+  "correct": 2,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 91
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 72
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 92
+   }
+  ]
+ },
+ {
+  "id": "q092",
+  "stem": "Has de buidar un dipòsit que conté 5 m3 de líquid i que està obert per la part superior. Obres una vàlvula amb sortida ubicada a la base del dipòsit i veus que en 10 minuts s’ha buidat la meitat del contingut. Quin temps trigarà a buidar-se la meitat restant?",
+  "options": [
+   "Es buidarà en menys temps, perquè oferirà menys resistència.",
+   "Es buidarà en el mateix temps, perquè el volum és el mateix.",
+   "Es buidarà en més temps, perquè es redueix la velocitat de sortida.",
+   "No es podrà buidar completament, perquè la pressió atmosfèrica ho impedeix."
+  ],
+  "correct": 2,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 92
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 58
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 68
+   }
+  ]
+ },
+ {
+  "id": "q093",
+  "stem": "D’acord amb el Reial decret 513/2017, de 22 de maig, pel qual s’aprova el Reglament d’instal·lacions de protecció contra incendis, per les BIE d’alta pressió, quina pressió dinàmica mínima a l’orifici de sortida de qualsevol BIE haurà de proporcionar la xarxa de canonades, durant 1 hora com a mínim, en la hipòtesi del funcionament simultani de les 2 BIE hidràulicament més desfavorables?",
+  "options": [
+   "35 kg/cm2 .",
+   "34.450 kPa.",
+   "45 kg/cm2 .",
+   "45.450 kPa."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 93
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 79
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 40
+   }
+  ]
+ },
+ {
+  "id": "q094",
+  "stem": "Indica quin element forma part de la seguretat passiva del vehicle:",
+  "options": [
+   "Direcció assistida.",
+   "ABS.",
+   "Coixí de seguretat (airbag).",
+   "Control de tracció."
+  ],
+  "correct": 2,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 94
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 54
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 17
+   }
+  ]
+ },
+ {
+  "id": "q095",
+  "stem": "D’acord amb la definició de sector de risc mínim, descrita a l’annex A del Document bàsic de seguretat en cas d’incendi (DB SI) del Codi tècnic de l’edificació (CTE), quina d’aquestes condicions que ha de complir un sector de risc mínim és INCORRECTA?",
+  "options": [
+   "Està destinat exclusivament a circulació de persones.",
+   "No pot constituir un sector sota rasant.",
+   "Evacua, des de tots els seus punts, mitjançant sortides d’edifici directes a un espai exterior segur.",
+   "Està separat de qualsevol altra zona de l’edifici que no tingui la consideració de sector de risc mínim mitjançant elements amb resistència al foc R30."
+  ],
+  "correct": 3,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": false,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 95
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 87
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 67
+   }
+  ]
+ },
+ {
+  "id": "q096",
+  "stem": "D’acord amb la norma UNE-EN 2:1994/A1:2005 sobre les classes de foc, quina de les afirmacions següents és CERTA?",
+  "options": [
+   "Els focs elèctrics són de classe E.",
+   "Els focs d’olis i greixos de cuina són de classe K.",
+   "Els focs que impliquen sòlids liquables són de classe A.",
+   "Els focs que impliquen metalls combustibles són de classe D."
+  ],
+  "correct": 3,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": true,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 96
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 96
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 96
+   }
+  ]
+ },
+ {
+  "id": "q097",
+  "stem": "En mecànica, quin dels següents NO correspon a una tipologia de rodament o coixinet de rodolament:",
+  "options": [
+   "Rodament de boles.",
+   "Rodament de corrons cilíndrics.",
+   "Rodament cònic.",
+   "Rodament de corrons quadrats."
+  ],
+  "correct": 3,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": true,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 97
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 97
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 97
+   }
+  ]
+ },
+ {
+  "id": "q098",
+  "stem": "És procedent declarar l’excedència forçosa dels funcionaris de l’Administració de la Generalitat de Catalunya:",
+  "options": [
+   "Aquesta figura no existeix a l’Administració de la Generalitat de Catalunya.",
+   "Quan es produeix una reducció de llocs de treball i no és possible de mantenir els funcionaris afectats en servei actiu per manca de llocs vacants amb dotació pressupostària.",
+   "Quan siguin nomenats per ocupar càrrecs polítics a la Generalitat de Catalunya, al Govern de l'Estat o en altres comunitats autònomes.",
+   "Com a conseqüència de l’obertura d’un expedient disciplinari."
+  ],
+  "correct": 1,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": true,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 98
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 98
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 98
+   }
+  ]
+ },
+ {
+  "id": "q099",
+  "stem": "Quin seria el material més adequat per construir una paret de càrrega?",
+  "options": [
+   "CLT (Cross-Laminated Timber).",
+   "Totxana.",
+   "Supermaó.",
+   "Blocs o pavès de vidre."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": true,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 99
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 99
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 99
+   }
+  ]
+ },
+ {
+  "id": "q100",
+  "stem": "Quina de les funcions següents té assignada la Sala Central de Bombers, d’acord amb el Decret 276/2016, de 19 de juliol, de les funcions de guàrdia i del sistema de comandament dels serveis de prevenció, extinció d'incendis i salvaments de la Generalitat de Catalunya?",
+  "options": [
+   "Analitzar diàriament la situació general del risc i la distribució inicial de recursos del servei de guàrdia a Catalunya.",
+   "Recollir les dades de les actuacions operatives realitzades a fi que es pugui confeccionar el comunicat d'actuació.",
+   "Assegurar el relleu i la continuïtat del servei de guàrdia.",
+   "Ser el màxim responsable de la direcció del servei de guàrdia en els àmbits establerts en aquest Decret i garantir el comandament únic en tots els serveis davant de situacions d'emergència, l'atenció dels quals correspon als serveis de prevenció, extinció d'incendis i salvaments de la Generalitat de Catalunya."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": true,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 100
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 100
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 100
+   }
+  ]
+ },
+ {
+  "id": "q101",
+  "stem": "Per utilitzar una dissolució d’hipoclorit de sodi (lleixiu) al 5% en volum, quina quantitat de lleixiu concentrat al 40% en volum hauràs d’utilitzar per preparar 5L de la dissolució desitjada?",
+  "options": [
+   "625 mL.",
+   "6.250 mL.",
+   "6,25 mL.",
+   "3.250 mL."
+  ],
+  "correct": 0,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": true,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 101
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 101
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 101
+   }
+  ]
+ },
+ {
+  "id": "q102",
+  "stem": "D’acord amb el punt 1 de la disposició addicional desena de la Llei 5/1994, de 4 de maig, de regulació dels serveis de prevenció i extinció d'incendis i de salvaments de Catalunya, per accedir a les diferents categories del Cos de Bombers el nombre de places reservades per a dones:",
+  "options": [
+   "No pot ésser inferior al 15% ni superior al 40% de les places convocades.",
+   "No pot ésser inferior al 25% ni superior al 40% de les places convocades.",
+   "No pot ésser inferior al 25% ni superior al 50% de les places convocades.",
+   "No pot ésser inferior al 30% ni superior al 50% de les places convocades."
+  ],
+  "correct": 1,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": true,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 102
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 102
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 102
+   }
+  ]
+ },
+ {
+  "id": "q103",
+  "stem": "Ordena les serres, muntanyes o massissos següents observant Catalunya de sud-oest a nord-est:",
+  "options": [
+   "Montgrí, serra del Corredor, muntanyes de Tivissa-Vandellòs, Montsià.",
+   "Serra de Cavalls, serra de Miralles, massís de Gavarres, serra de Montclús.",
+   "Serra de Castelltallat, serra del Tallat, serra de Pinòs, serra del Catllaràs.",
+   "Ports de Beseit, serra del Montmell, serra de l’Obac, serra de Rodes."
+  ],
+  "correct": 3,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": true,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 103
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 103
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 103
+   }
+  ]
+ },
+ {
+  "id": "q104",
+  "stem": "Quin perill identifica un número 2 en el color groc d’un diamant de perill NFPA-704?",
+  "options": [
+   "Eviteu l’ús de l’aigua.",
+   "Un canvi químic violent és possible a temperatures i pressions elevades.",
+   "Perill moderat per a la salut.",
+   "Provoca o afavoreix la combustió d’una substància."
+  ],
+  "correct": 1,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": true,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 104
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 104
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 104
+   }
+  ]
+ },
+ {
+  "id": "q105",
+  "stem": "En la reacció següent, quin és l’agent oxidant Zn (s) + Cu2+ (aq) → Zn2+ (aq) + Cu (s):",
+  "options": [
+   "Zn (s).",
+   "Cu2+ (aq).",
+   "Zn2+ (aq).",
+   "Cu (s)."
+  ],
+  "correct": 1,
+  "annulled": false,
+  "needsImage": false,
+  "reserve": true,
+  "sources": [
+   {
+    "exam": "81/25",
+    "model": "A",
+    "number": 105
+   },
+   {
+    "exam": "81/25",
+    "model": "B",
+    "number": 105
+   },
+   {
+    "exam": "81/25",
+    "model": "C",
+    "number": 105
+   }
+  ]
+ }
+]

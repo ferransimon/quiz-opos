@@ -1,69 +1,98 @@
-import Image from "next/image";
+"use client";
+
+import Link from "next/link";
+import { RecommendationCard } from "@/components/RecommendationCard";
+import { BANK } from "@/data/bank";
+import { TEMARI_SOURCE } from "@/data/topics";
+import { dayStreak } from "@/lib/stats";
+import { useDerived } from "@/lib/useDerived";
+import { useProgress } from "@/lib/useProgress";
 
 export default function Home() {
+  const { ready, attempts, settings } = useProgress();
+  const { ov, recs, pendingErrors } = useDerived(attempts);
+  const streak = ready ? dayStreak(attempts) : 0;
+  const top = recs[0];
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <div className="space-y-5">
+      <header className="flex items-start justify-between gap-3">
+        <div>
+          <h1 className="text-2xl font-extrabold leading-tight">Hola, futur bomber/a! 👋</h1>
+          <p className="text-muted">Practica una mica cada dia: és el que més funciona.</p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+        {streak > 0 && (
+          <span className="shrink-0 rounded-2xl bg-butter-200 px-3 py-1.5 text-sm font-extrabold text-butter-700" title="Dies seguits practicant">
+            🔥 {streak} {streak === 1 ? "dia" : "dies"}
+          </span>
+        )}
+      </header>
+
+      <Link
+        href="/quiz?mode=rapid"
+        className="block rounded-[2rem] bg-gradient-to-br from-lav-200 via-sky-200 to-mint-200 p-6 shadow-[0_4px_0_0_var(--color-lav-400)] transition active:translate-y-0.5 active:shadow-none"
+      >
+        <p className="text-sm font-extrabold uppercase tracking-wide text-lav-700">Un sol toc</p>
+        <p className="mt-1 text-3xl font-extrabold text-ink">Comença ara</p>
+        <p className="mt-1 text-ink/80">
+          {settings.sessionSize} preguntes barrejades, triades segons el que més et convé repassar.
+        </p>
+        <span className="btn-primary mt-4 w-full sm:w-auto">▶ Començar sessió</span>
+      </Link>
+
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+        <Link href="/quiz?mode=errors" className="card flex min-h-24 flex-col justify-center bg-rose-100 hover:bg-rose-200">
+          <span aria-hidden className="text-2xl">🔁</span>
+          <span className="font-extrabold text-rose-700">Repàs de fallades</span>
+          <span className="text-sm text-muted">{pendingErrors > 0 ? `${pendingErrors} pendents` : "Cap pendent"}</span>
+        </Link>
+        <Link href="/simulacre" className="card flex min-h-24 flex-col justify-center bg-peach-100 hover:bg-peach-200">
+          <span aria-hidden className="text-2xl">⏱️</span>
+          <span className="font-extrabold text-peach-700">Simulacre d&apos;examen</span>
+          <span className="text-sm text-muted">Amb temps i nota</span>
+        </Link>
+        <Link href="/temes" className="card flex min-h-24 flex-col justify-center bg-sky-100 hover:bg-sky-200">
+          <span aria-hidden className="text-2xl">📚</span>
+          <span className="font-extrabold text-sky-700">Per temes</span>
+          <span className="text-sm text-muted">Tot el temari 81/26</span>
+        </Link>
+      </div>
+
+      {ready && top && (
+        <section aria-labelledby="rec-h" className="space-y-2">
+          <h2 id="rec-h" className="text-lg font-extrabold">Què et recomano ara</h2>
+          <RecommendationCard rec={top} />
+          {recs.length > 1 && (
+            <Link href="/estadistiques" className="inline-block text-sm font-bold text-lav-700 underline">
+              Veure totes les recomanacions i estadístiques
+            </Link>
+          )}
+        </section>
+      )}
+
+      {ready && ov.answers > 0 && (
+        <section className="grid grid-cols-3 gap-3 text-center" aria-label="Resum">
+          <Stat label="Respostes" value={String(ov.answers)} />
+          <Stat label="Encert" value={ov.accuracy !== null ? `${Math.round(ov.accuracy * 100)}%` : "–"} />
+          <Stat label="Cobertura" value={`${Math.round(ov.coverage * 100)}%`} />
+        </section>
+      )}
+
+      <aside className="rounded-2xl bg-lav-100 p-4 text-sm text-lav-700">
+        <p>
+          <strong>Temari vigent:</strong> convocatòria {TEMARI_SOURCE.convocatoria} (34 temes), actualitzat a{" "}
+          {TEMARI_SOURCE.checked}. Les preguntes són les {BANK.length} oficials practicables de l&apos;examen anterior (81/25).
+        </p>
+      </aside>
+    </div>
+  );
+}
+
+function Stat({ label, value }: { label: string; value: string }) {
+  return (
+    <div className="card !p-3">
+      <p className="text-2xl font-extrabold">{value}</p>
+      <p className="text-xs font-bold text-muted">{label}</p>
     </div>
   );
 }
